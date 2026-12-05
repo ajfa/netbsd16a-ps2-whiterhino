@@ -123,3 +123,7 @@ is.
 GPL-2.0, the license of kernelreloaded, which the kloader patches modify; see
 `LICENSE`. NetBSD is under its own BSD licenses; the PS2 BIOS is Sony's. None of them
 are part of this repository.
+
+## AI assistance
+
+Written with the help of Claude (Anthropic).
